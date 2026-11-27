@@ -1,8 +1,15 @@
 # Table of contents
 
-* [App Launch](README.md)
+* [Introduction](README.md)
+
+## Getting started
+
+* [App Launch](app-launch/README.md)
   * [Login](app-launch/login.md)
   * [Cannot Log In to the Mobile App](app-launch/cannot-log-in-to-the-mobile-app.md)
+
+## Operations guide
+
 * [Intervention](intervention/README.md)
   * [Delivery](intervention/delivery.md)
   * [Pickup](intervention/pickup.md)
@@ -19,3 +26,8 @@
 * [Sites & Leads](sites-and-leads/README.md)
   * [Sites](sites-and-leads/sites.md)
   * [Leads](sites-and-leads/leads.md)
+
+## Reference
+
+* [Find a Topic (A–Z)](reference/find-a-topic.md)
+* [Glossary](reference/glossary.md)
