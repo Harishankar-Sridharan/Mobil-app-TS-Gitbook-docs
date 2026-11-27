@@ -19,7 +19,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Calendar](../mainactions/calendar.md) | MainActions | The calendar screen is your central hub for viewing and managing all your planned activities, whether for today or in the future. |
-| [Cancel](../intervention/cancel.md) | Intervention | Please note that this guide focuses specifically on the "Cancel Intervention" feature. |
+| [Cancel](../intervention/cancel.md) | Intervention | Cancel a visit that can’t be carried out, with a reason. |
 | [Cannot Log In to the Mobile App](../app-launch/cannot-log-in-to-the-mobile-app.md) | App Launch | If a driver cannot log in to the TourSolver mobile app, the cause is usually the user ID, the password, or the settings of the user in the TourSolver back office. |
 
 ## D
@@ -75,7 +75,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
-| [Undo](../intervention/undo.md) | Intervention | Please note that the provided sources focus specifically on the intervention undo process. |
+| [Undo](../intervention/undo.md) | Intervention | Reverse the last action that you recorded on a visit. |
 
 ## Related topics
 
