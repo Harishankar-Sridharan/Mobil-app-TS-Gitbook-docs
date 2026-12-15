@@ -17,19 +17,19 @@ Undo an intervention that you started and confirmed, so that your schedule stays
 
 1. Tap **Begin** to start the intervention.
 
-   <figure><img src="../.gitbook/assets/Media (9).jpg" alt="" width="300"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Media (9).jpg" alt="" width="300"><figcaption></figcaption></figure>
 
 2. In the confirmation pop-up, tap the green **confirm** button to confirm the intervention.
 
-   <figure><img src="../.gitbook/assets/Media (11) (1).jpg" alt="" width="300"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Media (11) (1).jpg" alt="" width="300"><figcaption></figcaption></figure>
 
 3. To undo the intervention, tap the red **undo** button at the bottom of the screen.
 
-   <figure><img src="../.gitbook/assets/Media (13).jpg" alt="" width="300"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Media (13).jpg" alt="" width="300"><figcaption></figcaption></figure>
 
 4. In the new confirmation pop-up, tap the green **confirm** button to finalize the cancellation.
 
-   <figure><img src="../.gitbook/assets/Media (10) (2).jpg" alt="" width="300"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Media (10) (2).jpg" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
