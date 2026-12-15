@@ -1,51 +1,55 @@
 # Undo
 
-### 1. Getting Started
+Undo an intervention that you started and confirmed, so that your schedule stays accurate when your plans change.
 
-Please note that the provided sources focus specifically on the intervention undo process. Therefore, detailed information regarding system requirements, installation, setup steps, or initial configuration of the TourSolver Mobile application is not available in these sources. You may need to refer to other documentation for these initial steps.
+## Before you begin
 
-### 2. Undo an Intervention
+* Sign in to the TourSolver Mobile app. See [Login](../app-launch/login.md).
+* Open the intervention that you want to undo.
 
-The **Undo an Intervention** feature allows you to revoke an intervention that you have previously confirmed. This is incredibly useful if your plans change unexpectedly, or if an intervention is no longer required after it has been initiated. By following a few simple steps, you can ensure that your schedule is accurate and that any unneeded interventions are promptly removed.
+## Feature overview
 
-### 3. How to Undo an Intervention
+* **Undo an intervention**: Revoke an intervention that you already confirmed, for example when your plans change unexpectedly or when the intervention is no longer required after you started it.
+* **Undo confirmation**: A confirmation pop-up prevents accidental cancellations.
+* **Success message**: A message confirms that the status is reverted to accepted.
 
-This section provides a step-by-step guide on how to successfully undo an intervention in TourSolver Mobile.
+## Undo a confirmed intervention
 
-**Scenario:** You have started an intervention and confirmed it, but now you need to undo it due to a change in plans or circumstances.
+1. Tap **Begin** to start the intervention.
 
-#### **Step-by-Step Instructions**
+   <figure><img src="../.gitbook/assets/Media (9).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-1. **Start the Intervention (Prerequisite)** Before you can undo an intervention, you first need to begin it.
-   *   Tap **Begin** to start the intervention.
+2. In the confirmation pop-up, tap the green **confirm** button to confirm the intervention.
 
-       <figure><img src="../.gitbook/assets/Media (9).jpg" alt="" width="375"><figcaption></figcaption></figure>
-2. **Confirm the Intervention** After tapping "begin," a confirmation pop-up will appear. You must confirm the intervention to proceed.
-   * A confirmation pop-up appears.
-   *   Tap the **green confirm button** on this pop-up to confirm the intervention.
+   <figure><img src="../.gitbook/assets/Media (11) (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-       <figure><img src="../.gitbook/assets/Media (11) (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
-3. **Initiate Undo** Once you have confirmed the intervention, if you decide you need to cancel it, look for the cancellation option.
-   *   Tap the **red undo button** located at the bottom of your screen. This action initiates the undo process.
+3. To undo the intervention, tap the red **undo** button at the bottom of the screen.
 
-       <figure><img src="../.gitbook/assets/Media (13).jpg" alt="" width="375"><figcaption></figcaption></figure>
+   <figure><img src="../.gitbook/assets/Media (13).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-       * _(Please note: This guide cannot include a direct video segment or GIF, but this step typically involves a brief animation showing the button press.)_
-4.  **Confirm the Undo** To prevent accidental cancellations, the system will ask you for a final confirmation.
+4. In the new confirmation pop-up, tap the green **confirm** button to finalize the cancellation.
 
-    * A new confirmation pop-up appears.
-    * Tap the **green confirm button** on this pop-up to finalize the cancellation.
+   <figure><img src="../.gitbook/assets/Media (10) (2).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-    <figure><img src="../.gitbook/assets/Media (10) (2).jpg" alt="" width="375"><figcaption></figcaption></figure>
-5. **Verify Successful Undo** After confirming the cancellation, the app will provide a message indicating the outcome of your action.
-   *   You will see a message confirming that **"Status reverted to the accepted successfully"**. This confirms that the intervention is no longer active.
+### Result
 
-       <figure><img src="../.gitbook/assets/Media (12) (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
+The message **"Status reverted to the accepted successfully"** appears. The intervention is no longer active.
 
-### 4. Productivity Tips
+<figure><img src="../.gitbook/assets/Media (12) (1).jpg" alt="" width="375"><figcaption></figcaption></figure>
 
-💡 **Always Confirm:** After initiating any action, especially cancellations, always look for the success message. This ensures that your action has been registered correctly by the app and provides peace of mind.
+## Tips
 
-⚠️ **Act Quickly:** If you realize an intervention needs to be canceled, it's best to do so as soon as possible after its initial confirmation. This helps keep your schedule accurate and prevents any unnecessary follow-ups.
+{% hint style="info" %}
+**Always check the success message**: After an action, especially a cancellation, look for the success message. It confirms that the app registered your action correctly.
+{% endhint %}
 
-We hope this guide helps you confidently manage your interventions in TourSolver Mobile!
+{% hint style="warning" %}
+**Act quickly**: If an intervention must be canceled, undo it as soon as possible after you confirm it. This keeps your schedule accurate and prevents unnecessary follow-ups.
+{% endhint %}
+
+## Related topics
+
+* [Delivery](delivery.md)
+* [Pickup](pickup.md)
+* [Cancel](cancel.md)
+* [Dashboard](../mainactions/dashboard.md)

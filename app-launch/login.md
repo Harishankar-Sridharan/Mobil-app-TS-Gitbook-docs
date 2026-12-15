@@ -1,49 +1,75 @@
 # Login
 
-### Getting Started
+Install the TourSolver mobile app on your device, and log in with the user ID and the password that your administrator gives you.
 
-To ensure the best experience with the Nomadia TourSolver application, please check the system requirements for your device.
+## Before you begin
 
-* **System Requirements** The Nomadia TourSolver application is designed to run on various mobile devices. To ensure the best experience, please check if your device meets the following requirements:
-  * **Android** devices must be running **version 8 to 14**.
-  * **iOS** (Apple) devices need to be running **version 15.5 or later**.
-* **Installation & Setup Steps** Getting the Nomadia TourSolver app on your device is quick and easy!
-  1. **Download the App**: You can download the Nomadia TourSolver application from either the **iOS App Store** (for Apple devices) or the **Google Play Store** (for Android devices).
-  2. **Launch the App**: After downloading, find the **TourSolver icon** on your device's main screen and **tap it** to open the app.
+* Check that your device meets the system requirements:
+  * **Android** devices: **version 8 to 14**.
+  * **iOS** (Apple) devices: **version 15.5 or later**.
+* Get your **user ID** and your **password** from your **TourSolver back office administrator**. The administrator sets them, and only the administrator can change your password.
+
+## Feature overview
+
+The login screen always appears when you launch the app. It contains these elements:
+
+* **User ID field**: Type your unique user ID.
+* **Password field**: Type your password.
+* **Eye icon**: Show or hide the password that you type in the **Password field**. Check the characters for mistakes, and then hide them again for security.
+* **Login button**: The blue button in the center of the screen. Tap it after you enter your details.
+* **App version number**: Displayed in the bottom right corner of the screen.
+
+## Install and open the app
+
+1. Download the Nomadia TourSolver app from the **App Store** (Apple devices) or the **Google Play Store** (Android devices).
+2. On the main screen of your device, tap the **TourSolver icon** to open the app.
 
 ![](<../.gitbook/assets/AppLaunch-Login_timestamp_0_to_04 (1).png>)
 
-* **Initial Configuration: Login Screen Overview** When you first launch the app, you'll always see the **login screen**. This screen is where you'll enter your information to access the app. It includes several key elements:
-  * **User ID Field**: This is where you will type your unique user identification.
-  * **Password Field**: This is where you will enter your secret password.
-  * **Blue Login Button**: Located in the center of the screen, you'll tap this button after entering your details.
-  * **App Version Number**: You'll find this displayed in the bottom right corner of the screen.
+### Result
 
-### Feature Explanations with Benefits
+The login screen opens.
 
-* **Password Visibility Toggle (Eye Icon)** The **password field** features a convenient **eye icon**. This feature allows you to **toggle the visibility of your typed password**. This means you can temporarily see the characters you're typing to ensure you haven't made any mistakes, then hide them again for security.
-  * 💡 **Tip**: Use the eye icon to double-check your password before tapping **Login**, especially if you're having trouble logging in!
+## Log in to the app
 
-### Common Tasks with Detailed Steps
-
-* **Logging In to the App** Your **user ID and password** are set by your **TourSolver back office administrator**. If you ever need to **change your password**, please **contact your administrator** directly. Here's how to log in:
-  1. **Enter Your Information**: Tap into the **User ID field** and type your user ID. Then, tap into the **Password field** and type your password.
-  2. **Tap Login**: Once both fields are filled, **tap the blue Login button**.
+1. Tap the **User ID field**, and type your user ID.
+2. Tap the **Password field**, and type your password.
+3. Tap the blue **Login** button.
 
 ![](../.gitbook/assets/AppLaunch-Login_timestamp_0_to_33.png)
 
-3. **Successful Login**: If your user ID and password are correct, you will be **successfully authenticated and logged into the app**.
+### Result
+
+If your user ID and your password are correct, you are authenticated and logged in to the app.
 
 ![](<../.gitbook/assets/AppLaunch-Login_timestamp_1_to_32 (1).png>)
 
-* **Troubleshooting: Incorrect Login** Sometimes, you might make a typo or forget your password. Don't worry, the app will let you know!
-  * If the **username or password you entered is incorrect**, an error message stating "**Incorrect username or password**" will appear. This message will be displayed between the password field and the login button.
-  * ⚠️ **Warning**: If you see this message, double-check your user ID and password for typos, and ensure your Caps Lock is not accidentally on.
+## Fix an incorrect login
+
+1. If the user ID or the password is incorrect, read the error message "**Incorrect username or password**". It appears between the **Password field** and the **Login** button.
 
 ![](<../.gitbook/assets/Media (5).jpg>)
 
-### Productivity Tips
+2. Check your user ID and your password for typos, and make sure that Caps Lock is not on.
+3. Tap the **eye icon** to check your password, and then tap **Login** again.
+4. If you still cannot log in, contact your TourSolver back office administrator.
 
-* 💡 **Password Management**: Always remember that your **TourSolver back office administrator** is the primary contact for any password changes or issues. Don't hesitate to reach out to them if you're having persistent login problems.
-* 💡 **Quick Check**: Use the **eye icon** next to the password field to quickly verify your password entry before tapping **Login**. This can save you time if you tend to make typos.
-* 💡 **Still cannot log in?**: See [Cannot Log In to the Mobile App](cannot-log-in-to-the-mobile-app.md).
+## Tips
+
+{% hint style="info" %}
+**Quick check**: Tap the **eye icon** next to the **Password field** to check your password before you tap **Login**. This saves time if you tend to make typos.
+{% endhint %}
+
+{% hint style="info" %}
+**Password management**: Your **TourSolver back office administrator** is your main contact for any password change or problem. Contact the administrator if your login problems continue.
+{% endhint %}
+
+{% hint style="info" %}
+**Still cannot log in?**: See [Cannot Log In to the Mobile App](cannot-log-in-to-the-mobile-app.md).
+{% endhint %}
+
+## Related topics
+
+* [App Launch](README.md)
+* [Cannot Log In to the Mobile App](cannot-log-in-to-the-mobile-app.md)
+* [Settings](../mainactions/settings.md)

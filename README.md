@@ -46,7 +46,7 @@ The **TourSolver Mobile** app is the field companion of TourSolver. Drivers and 
 | Section | What you will find |
 | ------- | ------------------ |
 | [Intervention](intervention/README.md) | Carry out your visits: deliver, collect, undo an action or cancel a visit. |
-| [MainActions](mainactions/README.md) | Use the main menu: the calendar, the dashboard and the settings. |
+| [Main Actions](mainactions/README.md) | Use the main menu: the calendar, the dashboard and the settings. |
 | [Package](package/README.md) | Load and unload the packages of your route. |
 | [Sites & Leads](sites-and-leads/README.md) | Manage the customer sites that you visit and the leads that you collect. |
 
@@ -86,7 +86,7 @@ The **TourSolver Mobile** app is the field companion of TourSolver. Drivers and 
 * [App Launch](app-launch/README.md)
 * [Login](app-launch/login.md)
 * [Intervention](intervention/README.md)
-* [MainActions](mainactions/README.md)
+* [Main Actions](mainactions/README.md)
 * [Find a Topic (A–Z)](reference/find-a-topic.md)
 * [Glossary](reference/glossary.md)
 * [TourSolver guide](https://nomadia-docs.gitbook.io/products)

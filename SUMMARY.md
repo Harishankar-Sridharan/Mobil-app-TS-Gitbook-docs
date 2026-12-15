@@ -16,7 +16,7 @@
   * [Undo](intervention/undo.md)
   * [Cancel](intervention/cancel.md)
   * [Refuse or Cancel a Visit Without Notifying the Customer](intervention/refuse-or-cancel-without-notifying-the-customer.md)
-* [MainActions](mainactions/README.md)
+* [Main Actions](mainactions/README.md)
   * [Calendar](mainactions/calendar.md)
   * [Dashboard](mainactions/dashboard.md)
   * [Route Not Received in the Mobile App](mainactions/route-not-received-in-the-mobile-app.md)

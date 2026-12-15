@@ -1,162 +1,181 @@
 # Sites
 
-### 1. Getting Started
+Use the **Sites** tab of **Sites & Leads** to view and manage the customer locations assigned to your current route, so that you stay organized, efficient, and well informed in the field.
 
-The TourSolver Mobile application's **Sites & Leads** feature simplifies managing customer information and optimizing your field tasks.
+## Before you begin
 
-* **System Requirements:** The provided sources do not specify system requirements for the TourSolver Mobile application.
-* **Installation/Setup Steps:** The provided sources do not include steps for installing or setting up the TourSolver Mobile application.
-* **Initial Configuration:** The sources indicate that **leads are secondary customer locations already stored in the database**. They can have records that are either assigned or not assigned to your current route. The application automatically optimizes routes, so the distance shown is for information only, not for further optimization.
+* Sign in to the **TourSolver Mobile** application.
+* Leads are secondary customer locations that are already stored in the database. Their records can be assigned or not assigned to your current route.
+* Your routes are already optimized automatically. The distance displayed is for information only, not for further optimization.
 
-### 2. Feature Explanations with Benefits
+## Feature overview
 
-The **Sites & Leads** feature offers a robust way to manage customer interactions:
+* **Customer sites**: The customer locations that are assigned to the current route.
+* **Detailed order cards**: Each customer order card shows the customer's name, address, email ID, phone number, and current location at a glance.
+* **Real-time updates**: Tap a customer card to see real-time updates of the customer's order, location, and specific preferences such as delivery instructions. The details also show the estimated distance, the estimated travel time, the territory of the lead, the contacts, and the linked documents.
+* **Optimized routes**: Routes are already optimized, so the distance displayed is for information only.
+* **Efficient field operations**: Smart filters and integrated navigation support your daily tasks.
 
-* **Customer Sites**: These are customer locations assigned to the current route
-* **Detailed Order Cards**: Each customer order card displays essential information at a glance, including the customer’s name, address, email ID, phone number, and current location.
-* **Real-time Updates**: When you tap on a customer card, you can access detailed information that includes real-time updates of the customer's order, location, and any specific preferences like delivery instructions. You’ll also see estimated distance, estimated travel time, the territory of the lead, contacts, and linked documents.
-* **Optimized Routes**: The application comes with routes that are already optimized, meaning the displayed distance is purely for your information.
-* **Efficient Field Operations**: Features like smart filters and integrated navigation are designed to support your daily tasks, helping you stay organized, efficient, and well-informed.
+## Open the Sites list
 
-### 3. Step by Step Instructions
-
-This section will guide you through the most frequent tasks you’ll perform within the **Sites & Leads** feature.
-
-#### Accessing Sites and Leads
-
-To begin, you need to access the main Sites & Leads section from your dashboard.
-
-1. From the dashboard, **tap** on the **Sites and Leads** button located at the bottom of the screen, next to the Calendar tab.
-2. Next, **tap** the S**ites** option, which is located before the Leads tab.
+1. On the dashboard, tap **Sites and Leads** at the bottom of the screen, next to the **Calendar** tab.
+2. Tap **Sites**, before the **Leads** tab.
 
 ![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_0_to_21.png)
 
-#### Viewing and Interacting with Customer Cards
+## View the details of a customer
 
-Each customer order is presented as a card with key information.
+Each customer order is displayed as a card with key information.
 
-1. To view detailed information, **tap directly on any customer card**.
+1. Tap a customer card.
 
 ![](../.gitbook/assets/Sites.png)
 
-#### Adding Customer Photos
+### Result
 
-You can add photos to a customer's record, either by taking a new picture or uploading one from your gallery.
+The detailed information of the customer is displayed.
 
-1. **Tap** the **photo icon** on the right side of the screen.
+## Add a photo to a customer
+
+You can take a new photo or upload one from your gallery.
+
+1. Tap the **photo icon** on the right side of the screen.
 2. To take a new photo:
-   * **Tap** the **camera icon** at the bottom.
-   * Take the snap.
-   * **Tap** the **tick mark** at the bottom to upload the image.
-   * **Tap** the **save icon** at the bottom to update the changes.
-3. To upload from your gallery:
-   * **Tap** the **photo icon** next to the camera icon.
-   * **Select a photo** from your gallery.
-   * **Tap Done** to upload the image.
+   * Tap the **camera icon** at the bottom.
+   * Take the photo.
+   * Tap the **tick mark** at the bottom to upload the image.
+   * Tap the **save icon** at the bottom to save the changes.
+3. To upload a photo from your gallery:
+   * Tap the **photo icon** next to the camera icon.
+   * Select a photo in your gallery.
+   * Tap **Done** to upload the image.
 
 ![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_1_to_13.png)
 
-#### Relocating a Customer Site
+## Relocate a customer site
 
-If a customer's coordinates need updating to your current position, you can do so easily.
+Relocate a site to update the customer's coordinates to your current position.
 
-1. **Tap** the **three-dot menu** at the top right corner of the screen.
-2. From the pop-up options, **select Relocate**.
-3. A confirmation message will appear. **Tap Confirm** to proceed.
+1. Tap the **three-dot menu** in the top-right corner of the screen.
+2. In the pop-up options, select **Relocate**.
+3. In the confirmation message, tap **Confirm**.
 
 ![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_1_to_59.png)
 
-#### Copying Customer Details
+### Result
 
-You can quickly copy customer details for easy sharing.
+The customer's coordinates are updated to your current position.
 
-1. **Tap** the **copy button** located just below the photo icon.
+## Copy the customer details
+
+1. Tap the **copy button**, just below the photo icon.
 
 ![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_2_to_16.png)
 
-#### Sending Customer Details to Another Device
+### Result
 
-You can share customer details with another person using a QR code.
+The customer details are copied and ready to share.
 
-1. After copying the customer details, **tap Send to device**.
-2. **Tap Use QR code**.
+## Send the customer details to another device
+
+Share the customer details with another person with a QR code.
+
+1. Copy the customer details.
+2. Tap **Send to device**.
+3. Tap **Use QR code**.
 
 ![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_2_to_22.png)
 
-#### Navigating Using Maps
+## Navigate to a customer
 
-The application integrates with navigation apps like Google Maps for seamless driving directions.
+The application integrates with navigation apps, such as Google Maps, for driving directions.
 
-1. **Tap** on the **navigation button** located below the copy button.
-2. The app will offer available navigation options, such as **Google Maps**.
-3. **Select Google Maps**.
+1. Tap the **navigation button**, below the copy button.
+2. In the available navigation options, select **Google Maps**.
 
 ![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_2_to_44.png)
 
-#### Linking Documents
+## Link a document to a customer
 
-You can link important documents to a customer's record, either by taking a photo of the document or uploading from a folder.
+You can take a photo of a document or upload a document from a folder.
 
-1. **Tap** the **document icon** next to "linked documents".
+1. Tap the **document icon** next to **Linked documents**.
 2. To take a photo of a document:
-   * **Tap** the **camera icon** at the bottom.
-   * Take the snap.
-   * **Tap** the **tick mark** at the bottom to upload the image.
-   * **Tap** the **save icon** at the bottom to update the changes.
+   * Tap the **camera icon** at the bottom.
+   * Take the photo.
+   * Tap the **tick mark** at the bottom to upload the image.
+   * Tap the **save icon** at the bottom to save the changes.
 3. To upload a document from a folder:
-   * **Tap** the **photo icon** next to the camera icon.
-   * **Select Documents**.
-   * **Tap Confirm** to proceed.
-   * **Select a document** from the folder.
+   * Tap the **photo icon** next to the camera icon.
+   * Select **Documents**.
+   * Tap **Confirm**.
+   * Select a document in the folder.
 
 ![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_3_to_13.png)
 
-#### Switching Between List and Map Views
+## Switch between the list and map views
 
-You can switch between two views to best suit your needs:
-
-1. To see customer sites visually on a map, **tap the map icon**.
-   * **Result**: The app displays customer locations on a map.
-2. To view a detailed summary of customer information, **tap the list icon**.
+1. To see the customer sites on a map, tap the **map icon**.
+2. To see a detailed summary of the customer information, tap the **list icon**.
 
 ![](../.gitbook/assets/Sites.png)
 
-#### Searching for Customers
+### Result
 
-Quickly find specific customer entries using the search bar.
+In the map view, the app displays the customer locations on a map. In the list view, it displays the summary of the customer information.
 
-1. **Tap** the **search icon** below the map icon.
-2. **Use the search bar** to find entries by customer's name, address, or address type.
-3. **Select the address** from the drop-down list.
-   * **Result**: The address results will display.
+## Search for a customer
+
+1. Tap the **search icon**, below the map icon.
+2. In the search bar, enter the customer's name, address, or address type.
+3. Select the address in the drop-down list.
 
 ![](../.gitbook/assets/Sites.png)
 
-#### Displaying Nearby Sites ("Around Me")
+### Result
 
-See customer sites close to your current location on the map.
+The address results are displayed.
 
-1. **Tap** the **Around Me button** to display nearby sites on the map.
-2. You can **zoom in and zoom out** to view the customer's location more closely.
+## Display the sites around you
 
-![](<../.gitbook/assets/Sites 1.png>)
-
-#### Filtering by Distance or Time
-
-Narrow down your customer list based on proximity or travel time.
-
-1. **Tap** the **Filter option** below the search icon.
-2. You can narrow the list by setting a **maximum distance in miles** or **travel time in minutes**.
-   * **Example**: You can filter to show only customers within a 4.35-mile radius or up to 15.53 miles, based on your service range.
-3. After entering your criteria, **tap the save button** to apply the changes.
+1. Tap **Around Me** to display the nearby sites on the map.
+2. Zoom in or out to see the customer's location more closely.
 
 ![](<../.gitbook/assets/Sites 1.png>)
 
-### 4. Productivity Tips
+## Filter the sites by distance or travel time
 
-* **Utilize Filters**: Use the distance and time filters to efficiently narrow down your customer list, helping you focus on the most relevant leads for your current service range.
-* **Leverage Map View**: Switch to the map view to visually understand customer locations and their proximity to your current position, especially when using the "Around Me" feature.
-* **Keep Records Updated**: Regularly add customer photos and link documents to ensure all customer information is comprehensive and up-to-date, supporting better service.
-* **Seamless Navigation**: Always use the integrated navigation feature to save time and ensure you have the most optimized directions to your customer sites.
+1. Tap the **Filter** option, below the search icon.
+2. Set a **maximum distance in miles** or a **travel time in minutes**. For example, show only the customers within a 4.35-mile radius, or up to 15.53 miles, based on your service range.
+3. Tap the **save button** to apply the changes.
 
-The TourSolver Mobile application's Sites & Leads feature is designed to empower your daily field operations, helping you stay organized, efficient, and well-informed. We hope this guide helps you make the most of its powerful capabilities!
+![](<../.gitbook/assets/Sites 1.png>)
+
+### Result
+
+The list shows only the customers that match your criteria.
+
+## Tips
+
+{% hint style="info" %}
+**Use the filters**: Use the distance and time filters to narrow your customer list and focus on the most relevant leads for your current service range.
+{% endhint %}
+
+{% hint style="info" %}
+**Use the map view**: Switch to the map view to see the customer locations and their proximity to your current position, especially with **Around Me**.
+{% endhint %}
+
+{% hint style="info" %}
+**Keep records up to date**: Add customer photos and link documents regularly, so that the customer information stays complete and up to date.
+{% endhint %}
+
+{% hint style="info" %}
+**Use the integrated navigation**: Use the navigation button to save time and get the most optimized directions to your customer sites.
+{% endhint %}
+
+## Related topics
+
+* [Sites & Leads](README.md)
+* [Leads](leads.md)
+* [Dashboard](../mainactions/dashboard.md)
+* [Calendar](../mainactions/calendar.md)

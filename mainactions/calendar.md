@@ -1,116 +1,125 @@
 # Calendar
 
-### 1. Getting Started&#x20;
+Use the calendar screen to view and manage all your planned activities, for today or for a future date.
 
-The calendar screen is your central hub for viewing and managing all your planned activities, whether for today or in the future.
+## Before you begin
 
-* **System Requirements & Installation/Setup:** The provided sources do not specify system requirements or detailed installation/setup steps for the TourSolver Mobile app. Please refer to your organization's IT department or the app store listing for this information.
-* **Initial Configuration: Opening the Calendar** Your journey begins from the main dashboard of the app.
-  1. Look for the main action buttons at the **bottom** of your app screen.
-  2. **Tap** the **calendar button**.
+* Sign in to the **TourSolver Mobile** app. See [Login](../app-launch/login.md).
+* The system requirements and the installation steps of the app are not described here. For this information, contact the IT department of your organization or see the app store listing.
+
+## Feature overview
+
+* **Daily view (default)**: Shows the schedule of the current day, with the customer interventions and events such as lunch or briefings, as **cards**. A horizontal red line shows the current time, so that you see where you are in your day.
+* **Date selection**: Shows the interventions of a specific date, past (if enabled) or future. Open it with the **calendar icon** at the top left of the calendar screen.
+* **Calendar view (cards)**: Lists all the interventions of the selected date as **cards**. Each card shows the customer's name, the address, the start and end times, and the duration. A small colored circle on the right shows the current status of the intervention. Events such as "lunch break", "briefing", "loading", and "unloading" are also listed.
+* **Map view**: Shows your start location and all the interventions of the day, numbered in sequence, to help you understand your travel plan. A route summary shows the number of interventions, the total duration, and the distance to travel. In full-screen mode, the intervention cards are displayed alongside the map.
+* **Filters and display options**: Switch between the day, week, and list views, and access the actions. Open them with the **filter button** at the top right of the screen.
+* **Intervention status color legend**: Shows the status of each intervention at a glance, by its color. Open it with the **filter button**:
+  * **Red**: Awaiting.
+  * **Light red**: Accepted. A card that says "Your next visit" also shows your next action.
+  * **Yellow**: In progress.
+  * **Green**: Completed.
+  * **Dark purple**: Refused.
+  * **Light purple**: Abandoned.
+
+## Open the calendar
+
+1. Go to the main dashboard of the app.
+2. In the main action buttons at the **bottom** of the screen, tap the **calendar button**.
 
 ![](../.gitbook/assets/MainActions-Calendar_timestamp_0_to_12–0_to_29.gif)
 
-### 2. Feature Explanations & Benefits
+## Change the view date
 
-The TourSolver Mobile calendar offers powerful features to keep you organized and efficient.
-
-* **Daily View (Default):**
-  * **Benefit:** Provides an immediate overview of your current day's schedule, including customer interventions and events like lunch or briefings.
-  * **Details:** Displays interventions as **cards**. A horizontal red line shows the current timeline, helping you see where you are in your day.
-* **Date Selection:**
-  * **Benefit:** Allows you to easily view interventions for any specific date, past (if enabled) or future.
-  * **Details:** Accessed via the **calendar icon** at the top left of the calendar screen.
-* **Calendar View (Cards):**
-  * **Benefit:** Presents a clear, list-like view of all interventions for a selected date, detailing customer information and timings.
-  * **Details:** Each intervention is displayed as a **card**, showing the customer's name, address, start/end times, and duration. A small colored circle on the right indicates the intervention's current status. Events like "lunch break," "briefing," "loading," and "unloading" are also listed.
-* **Map View:**
-  * **Benefit:** Offers a visual overview of your daily route and the location of each intervention, helping you understand your travel plan.
-  * **Details:** Shows your start location and all interventions for the day, numbered in sequence. A route summary displays the number of interventions, total duration, and distance to travel. You can also see intervention cards alongside the map in full-screen mode.
-* **Filters and Display Options:**
-  * **Benefit:** Customize how you view your schedule, allowing you to switch between day, week, or list views, and access important actions.
-  * **Details:** Accessed via the **filter button** at the top right of the screen.
-* **Intervention Status Color Legend:**
-  * **Benefit:** Quickly understand the status of each intervention at a glance based on its color.
-  * **Details:** The color legend is accessible by tapping the **filter button**.
-    * **Red:** Awaiting status.
-    * **Light Red:** Accepted status (this is also indicated if a card says "your next visit" as your next action).
-    * **Yellow:** In progress.
-    * **Green:** Completed.
-    * **Dark Purple:** Refused.
-    * **Light Purple:** Abandoned.
-
-***
-
-### 3. Step by Step Instructions
-
-Here's how to perform key actions within the TourSolver Mobile Calendar.
-
-**3.1. Changing the View Date** To view your schedule for a different day:
-
-1. From the calendar screen, tap the **calendar icon** at the **top left**.
+1. On the calendar screen, tap the **calendar icon** at the **top left**.
 
 ![](../.gitbook/assets/MainActions-Calendar_timestamp_0_to_32–0_to_46.gif)
 
-2. The current month will be displayed with today's date highlighted.
-3. You have several options to pick another date:
+2. The current month is displayed, with today's date highlighted.
+3. Select another date.
 
 ![](../.gitbook/assets/MainActions-Calendar_timestamp_0_to_55–1_to_03.gif)
 
-4\. Once you've chosen your date, tap **OK** to confirm your selection or **Cancel** to close the pop-up without changing the date.
+4. Tap **OK** to confirm your selection, or tap **Cancel** to close the pop-up without changing the date.
 
 ![](../.gitbook/assets/MainActions-Calendar_timestamp_1_to_53–2_to_04.gif)
 
-**3.2. Switching Between Calendar and Map Views** You can choose how you want to visualize your interventions:
+### Result
 
-1. At the top center of the screen, next to the calendar icon, you'll see two view icons.
-2. **Tap** the respective icon to switch:
+The calendar shows the interventions of the selected date.
+
+## Switch between the calendar and map views
+
+1. At the top center of the screen, next to the calendar icon, find the two view icons.
+2. Tap the icon of the view that you want to display.
 
 ![](../.gitbook/assets/MainActions-Calendar_timestamp_2_to_12–2_to_19.gif)
 
-**3.3. Using Filters and Display Options** To refine your view or access actions:
+## Filter the display
 
 1. Tap the **filter button** at the **top right** of the screen.
 
 ![](../.gitbook/assets/MainActions-Calendar_timestamp_2_to_33–2_to_37.gif)
 
-2. From this menu, you can switch between Week, Day and List
+2. Select **Week**, **Day**, or **List**.
 
 ![](../.gitbook/assets/MainActions-Calendar_timestamp_5_to_44–5_to_53.gif)
 
-**3.4. Viewing Intervention Details in Card View**
+## View the intervention details
 
-1. Once your filters are set, scroll down to see all your interventions for the selected date.
-2. Each intervention appears as a **card**.
-3. On each card, you'll see:
+1. After you set your filters, scroll down to see all the interventions of the selected date. Each intervention appears as a **card**.
+2. On each card, check:
    * The customer's **name** and **address**.
-   * Intervention **start and end times** and **duration**.
-   * A small **colored circle** indicating the current status (refer to the Color Legend in the filter menu).
-     * 💡 **Tip:** If a card says "**Your next visit**," it signifies your immediate next action.
-4. To see more details and start a task, **tap** an intervention card.
-   * \[Screenshot: Example intervention card with highlighted details]
+   * The **start and end times** and the **duration** of the intervention.
+   * The small **colored circle**, which shows the current status. For the meaning of the colors, see the color legend in the filter menu.
+3. If a card says "**Your next visit**", it is your immediate next action.
+4. To see more details and start a task, tap the intervention card.
 
-**3.5. Exploring the Map View** For a visual overview of your route:
+## Explore the map view
 
 1. Tap the **map view icon** at the top center of the screen.
-2. The map will display:
+2. Check the map. It shows:
    * Your **start location**.
-   * Each intervention for the day, **numbered in order**.
-   * A **route summary** including the number of interventions, total duration, and distance to travel.
-   * Your **route drawn** on the map.
-3. **Full Screen Map View:**
+   * Each intervention of the day, **numbered in order**.
+   * A **route summary**, with the number of interventions, the total duration, and the distance to travel.
+   * Your **route**, drawn on the map.
+3. Open the full-screen map view to see the intervention cards alongside the map.
 
 ![](../.gitbook/assets/MainActions-Calendar_timestamp_4_to_23–4_to_29.gif)
 
-**3.6. Returning to the Main Calendar Screen** You can always return to the main calendar screen by tapping the **back arrow** at the **top left**.
+## Return to the main calendar screen
 
-***
+1. Tap the **back arrow** at the **top left**.
 
-### 4. Productivity Tips
+### Result
 
-💡 The calendar screen is designed to help you quickly see and manage interventions for any date, today or in the future.
+The main calendar screen is displayed.
 
-* **Stay Updated:** Regularly use the **"Update my agenda"** feature (found under the **filter button > Actions**) to ensure your calendar reflects the latest changes from your planner. This is crucial for accurate scheduling.
-* **Quick Search:** If you need to find a specific intervention, don't scroll endlessly! Use the **"Search for an intervention"** tool (also under **filter button > Actions**) to quickly locate it by typing a name, number, date, or address.
-* **Visual Planning:** Leverage the **Map View** to understand your daily route and the geographical distribution of your interventions. This can help you anticipate travel times and optimize your sequence of visits.
-* **Status at a Glance:** Familiarize yourself with the **color legend** for intervention statuses. This allows for rapid identification of accepted, in-progress, completed, or other statuses without needing to tap into each card.
+## Tips
+
+{% hint style="info" %}
+**One screen for all dates**: The calendar screen helps you quickly see and manage the interventions of any date, today or in the future.
+{% endhint %}
+
+{% hint style="info" %}
+**Stay updated**: Use **Update my agenda** (**filter button** > **Actions**) regularly, so that your calendar shows the latest changes from your planner. This is crucial for accurate scheduling.
+{% endhint %}
+
+{% hint style="info" %}
+**Quick search**: To find a specific intervention without scrolling, use **Search for an intervention** (**filter button** > **Actions**) and type a name, a number, a date, or an address.
+{% endhint %}
+
+{% hint style="info" %}
+**Visual planning**: Use the **map view** to understand your daily route and where your interventions are. This helps you anticipate the travel times and optimize the sequence of your visits.
+{% endhint %}
+
+{% hint style="info" %}
+**Status at a glance**: Learn the **color legend** of the intervention statuses. You then identify the accepted, in-progress, completed, and other interventions without opening each card.
+{% endhint %}
+
+## Related topics
+
+* [Dashboard](dashboard.md)
+* [Settings](settings.md)
+* [Route Not Received in the Mobile App](route-not-received-in-the-mobile-app.md)
+* [Delivery](../intervention/delivery.md)

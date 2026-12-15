@@ -1,112 +1,107 @@
 # Loading - Unloading
 
-## 1. Getting Started
+Manage the packages that you deliver to customers and the packages that you bring back, from the **Packages** section of the TourSolver mobile app.
 
-To begin using the Loading-Unloading features, you'll first need to access the correct section of the app.
+## Before you begin
 
-### 2. Accessing the Packages Section
+* Log in to the TourSolver mobile app. See [Login](../app-launch/login.md).
+* For the system requirements, the installation, and the initial setup of the app, see [Login](../app-launch/login.md). This page covers only the Loading and Unloading features.
 
-1. On your dashboard, **locate the Packages icon** at the top left corner of your screen.
+## Feature overview
+
+* **Packages icon**: Opens the **Packages** section, from the top left corner of your dashboard.
+* **Loading tab**: Manage the packages to deliver to customers. Each **package card** shows the **loaded date and time**, the **package name**, and the **customer information**.
+* **Unloading tab**: Display the packages **returned to the warehouse** (for example, when the customer is unavailable), and manage the parcels that you **picked up from a customer**. Each intervention card shows the **loaded and unloaded date and time**, the **package name**, the **customer name**, and the **customer address**.
+* **Parcel icon**: Gives a quick overview of the status of your parcels, with its color (blue, red, yellow).
+* **Torch icon**: Turns on the flashlight to scan barcodes in poor lighting.
+* **Keyboard icon**: Lets you type the code of a barcode that you cannot scan.
+
+## Open the Packages section
+
+1. On your dashboard, tap the **Packages icon** in the top left corner of the screen.
 
 ![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_04–0_to_08.gif>)
 
-### 3. Navigating Between Loading and Unloading Tabs
+## Switch between the Loading and Unloading tabs
 
-Within the Packages section, you can switch between two main functions: Loading and Unloading.
-
-![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_21–0_to_27.gif>)
-
-2. **Tap** on the desired tab (**Loading** or **Unloading**) to switch between them.
+1. In the **Packages** section, find the two main functions: **Loading** and **Unloading**.
 
 ![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_21–0_to_27.gif>)
 
-### 4. Understanding Parcel Statuses
+2. Tap the tab that you want (**Loading** or **Unloading**) to switch between them.
 
-To get a quick overview of your parcels' status, look for the **Parcel icon**.
+![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_21–0_to_27.gif>)
+
+## Check the parcel statuses
+
+1. Look at the **Parcel icon** for a quick overview of the status of your parcels.
 
 ![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_37–0_to_47.gif>)
 
-⚠️ **Important**: This guide focuses on the app's functionality based on the provided sources. Information regarding system requirements, installation, or initial setup steps are not available in the given material. You may need to consult other documentation for those details.
+## Scan a package barcode
 
-***
+Scanning barcodes is the main way to manage packages in both the **Loading** and **Unloading** tabs.
 
-## 5. Understanding Loading and Unloading
-
-The TourSolver Mobile App helps you manage packages for delivery and returns efficiently.
-
-### Loading Tab Functions
-
-The **Loading** tab is where you manage packages that need to be delivered to customers.
-
-* You can view essential details for each package directly on its **package card**, such as:
-  * **Loaded date and time**
-  * **Package name**
-  * **Customer information**
-
-### Unloading Tab Functions
-
-The **Unloading** tab is used for two main purposes:
-
-* Displaying packages that have been **returned to the warehouse** (for example, due to customer unavailability).
-* Managing parcels that you have **picked up from a customer**.
-* On an intervention card in the Unloading tab, you can view:
-  * **Loaded and unloaded date and time**
-  * **Package name**
-  * **Customer name**
-  * **Customer address**
-
-***
-
-## 6. Step by Step Instructions
-
-Here are detailed steps for common tasks you'll perform in the app.
-
-### 1. Scanning Barcodes (Loading & Unloading)
-
-Scanning barcodes is a primary way to manage packages in both the Loading and Unloading tabs.
+1. Open the **Loading** or **Unloading** tab.
 
 ![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_21–0_to_27.gif>)
 
-2. **Scan** the package barcode.
+2. Scan the package barcode. In poor lighting, tap the **Torch icon** to turn on the flashlight.
 
 ![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_1_to_36–1_to_43.gif>)
 
-**Warning**: If the barcode is **damaged** and cannot be scanned:
+3. If the barcode is damaged and cannot be scanned, tap the **Keyboard icon**, and type the code manually.
 
 ![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_1_to_51–1_to_56.gif>)
 
-2\. Adding Comments
+## Add a comment to a package
 
-You can add important notes or details to package information in both Loading and Unloading sections.
-
-![](<../.gitbook/assets/Loaded successfully (2).png>)
-
-### 2. Adding Photos (Unloading Tab Only)
-
-You can add images of packages, especially useful for returned or picked-up items in the Unloading tab.
+1. In the **Loading** or **Unloading** tab, add your notes or details to the package information.
 
 ![](<../.gitbook/assets/Loaded successfully (2).png>)
 
-#### Option A: Taking a New Photo
+## Add a photo to a package
+
+You can add photos of packages in the **Unloading** tab only. Photos are useful for returned or picked-up packages.
+
+1. In the **Unloading** tab, open the package to which you want to add a photo.
 
 ![](<../.gitbook/assets/Loaded successfully (2).png>)
 
-#### Option B: Choosing an Existing Image from Your Gallery
+2. Choose one of these options.
+
+* **Take a new photo**: Take a photo of the package with the camera of your device.
+
+![](<../.gitbook/assets/Loaded successfully (2).png>)
+
+* **Choose an existing image**: Select an image from your gallery.
 
 ![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_4_to_34–4_to_40.gif>)
 
-#### Option C: Cancelling Without Uploading
+* **Cancel**: Close the photo options without uploading a photo.
 
 ![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_4_to_02–4_to_24.gif>)
 
-***
+## Tips
 
-## 7. Productivity Tips
+{% hint style="info" %}
+**Quick status check**: Check the color of the **Parcel icon** (blue, red, yellow) for a fast overview of your parcel statuses, without opening each package card.
+{% endhint %}
 
-* **Quick Status Check**: Always check the **Parcel icon's color** (blue, red, yellow) for a fast overview of your parcel statuses without needing to open each package card.
-* **Use Flashlight for Tricky Barcodes**: Don't waste time trying to scan in poor lighting. The **Torch icon** is there to help!
-* **Manual Entry for Damaged Codes**: If a barcode is unreadable, use the **Keyboard icon** to manually enter the code quickly and avoid delays.
-* **Add Comments and Photos**: For returned or picked-up packages, detailed comments and photos can be crucial for record-keeping and avoiding future issues.
+{% hint style="info" %}
+**Use the flashlight for tricky barcodes**: Don't waste time scanning in poor lighting. Tap the **Torch icon**.
+{% endhint %}
 
-***
+{% hint style="info" %}
+**Manual entry for damaged codes**: If a barcode is unreadable, tap the **Keyboard icon** to type the code quickly and avoid delays.
+{% endhint %}
 
+{% hint style="info" %}
+**Add comments and photos**: For returned or picked-up packages, detailed comments and photos help your record-keeping and avoid future issues.
+{% endhint %}
+
+## Related topics
+
+* [Package](README.md)
+* [Delivery](../intervention/delivery.md)
+* [Pickup](../intervention/pickup.md)

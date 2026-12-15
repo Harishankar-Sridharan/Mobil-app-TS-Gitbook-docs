@@ -18,7 +18,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
-| [Calendar](../mainactions/calendar.md) | MainActions | The calendar screen is your central hub for viewing and managing all your planned activities, whether for today or in the future. |
+| [Calendar](../mainactions/calendar.md) | Main Actions | The calendar screen is your central hub for viewing and managing all your planned activities, whether for today or in the future. |
 | [Cancel](../intervention/cancel.md) | Intervention | Cancel a visit that can’t be carried out, with a reason. |
 | [Cannot Log In to the Mobile App](../app-launch/cannot-log-in-to-the-mobile-app.md) | App Launch | If a driver cannot log in to the TourSolver mobile app, the cause is usually the user ID, the password, or the settings of the user in the TourSolver back office. |
 
@@ -26,7 +26,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
-| [Dashboard](../mainactions/dashboard.md) | MainActions | Upon successful login, you will immediately see your personalized Dashboard screen. |
+| [Dashboard](../mainactions/dashboard.md) | Main Actions | Upon successful login, you will immediately see your personalized Dashboard screen. |
 | [Delivery](../intervention/delivery.md) | Intervention | To begin using the TourSolver Mobile app, follow these steps. |
 
 ## I
@@ -47,7 +47,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
-| [MainActions](../mainactions/README.md) | MainActions | Use the main menu: the calendar, the dashboard and the settings. |
+| [Main Actions](../mainactions/README.md) | Main Actions | Use the main menu: the calendar, the dashboard and the settings. |
 
 ## P
 
@@ -61,13 +61,13 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Refuse or Cancel a Visit Without Notifying the Customer](../intervention/refuse-or-cancel-without-notifying-the-customer.md) | Intervention | A driver can refuse a visit that they cannot perform, or cancel a visit that they already accepted. |
-| [Route Not Received in the Mobile App](../mainactions/route-not-received-in-the-mobile-app.md) | MainActions | When the planner shares a route from the TourSolver back office, the route appears in the mobile app of the driver. |
+| [Route Not Received in the Mobile App](../mainactions/route-not-received-in-the-mobile-app.md) | Main Actions | When the planner shares a route from the TourSolver back office, the route appears in the mobile app of the driver. |
 
 ## S
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
-| [Settings](../mainactions/settings.md) | MainActions | Adjust the settings of the mobile app. |
+| [Settings](../mainactions/settings.md) | Main Actions | Adjust the settings of the mobile app. |
 | [Sites](../sites-and-leads/sites.md) | Sites & Leads | The TourSolver Mobile application's Sites & Leads feature simplifies managing customer information and optimizing your field tasks. |
 | [Sites & Leads](../sites-and-leads/README.md) | Sites & Leads | Manage the customer sites that you visit and the leads that you collect. |
 
