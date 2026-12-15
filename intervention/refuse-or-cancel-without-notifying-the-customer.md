@@ -21,7 +21,7 @@ Refuse a visit that you cannot perform, or cancel a visit that you already accep
 3. Turn on **Decline deliveries**.
 4. If needed, turn on **Cancel accepted deliveries**.
 
-![](<../.gitbook/assets/Intervention-Refuse_DeliveriesSettings.jpg>)
+<figure><img src="../.gitbook/assets/Intervention-Refuse_DeliveriesSettings.jpg" alt="" width="700"><figcaption></figcaption></figure>
 
 ## Refuse a visit without notifying the customer (driver)
 

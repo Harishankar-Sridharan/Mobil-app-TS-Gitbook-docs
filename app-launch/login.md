@@ -24,7 +24,7 @@ The login screen always appears when you launch the app. It contains these eleme
 1. Download the Nomadia TourSolver app from the **App Store** (Apple devices) or the **Google Play Store** (Android devices).
 2. On the main screen of your device, tap the **TourSolver icon** to open the app.
 
-![](<../.gitbook/assets/AppLaunch-Login_timestamp_0_to_04 (1).png>)
+<figure><img src="../.gitbook/assets/AppLaunch-Login_timestamp_0_to_04 (1).png" alt="" width="120"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -36,19 +36,19 @@ The login screen opens.
 2. Tap the **Password field**, and type your password.
 3. Tap the blue **Login** button.
 
-![](../.gitbook/assets/AppLaunch-Login_timestamp_0_to_33.png)
+<figure><img src="../.gitbook/assets/AppLaunch-Login_timestamp_0_to_33.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
 If your user ID and your password are correct, you are authenticated and logged in to the app.
 
-![](<../.gitbook/assets/AppLaunch-Login_timestamp_1_to_32 (1).png>)
+<figure><img src="../.gitbook/assets/AppLaunch-Login_timestamp_1_to_32 (1).png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Fix an incorrect login
 
 1. If the user ID or the password is incorrect, read the error message "**Incorrect username or password**". It appears between the **Password field** and the **Login** button.
 
-![](<../.gitbook/assets/Media (5).jpg>)
+<figure><img src="../.gitbook/assets/Media (5).jpg" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Check your user ID and your password for typos, and make sure that Caps Lock is not on.
 3. Tap the **eye icon** to check your password, and then tap **Login** again.

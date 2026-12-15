@@ -20,23 +20,23 @@ Manage the packages that you deliver to customers and the packages that you brin
 
 1. On your dashboard, tap the **Packages icon** in the top left corner of the screen.
 
-![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_04–0_to_08.gif>)
+<figure><img src="../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_04–0_to_08.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Switch between the Loading and Unloading tabs
 
 1. In the **Packages** section, find the two main functions: **Loading** and **Unloading**.
 
-![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_21–0_to_27.gif>)
+<figure><img src="../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_21–0_to_27.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Tap the tab that you want (**Loading** or **Unloading**) to switch between them.
 
-![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_21–0_to_27.gif>)
+<figure><img src="../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_21–0_to_27.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Check the parcel statuses
 
 1. Look at the **Parcel icon** for a quick overview of the status of your parcels.
 
-![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_37–0_to_47.gif>)
+<figure><img src="../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_37–0_to_47.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Scan a package barcode
 
@@ -44,21 +44,21 @@ Scanning barcodes is the main way to manage packages in both the **Loading** and
 
 1. Open the **Loading** or **Unloading** tab.
 
-![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_21–0_to_27.gif>)
+<figure><img src="../.gitbook/assets/Package-Loading and Unloading_timestamp_0_to_21–0_to_27.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Scan the package barcode. In poor lighting, tap the **Torch icon** to turn on the flashlight.
 
-![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_1_to_36–1_to_43.gif>)
+<figure><img src="../.gitbook/assets/Package-Loading and Unloading_timestamp_1_to_36–1_to_43.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 3. If the barcode is damaged and cannot be scanned, tap the **Keyboard icon**, and type the code manually.
 
-![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_1_to_51–1_to_56.gif>)
+<figure><img src="../.gitbook/assets/Package-Loading and Unloading_timestamp_1_to_51–1_to_56.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Add a comment to a package
 
 1. In the **Loading** or **Unloading** tab, add your notes or details to the package information.
 
-![](<../.gitbook/assets/Loaded successfully (2).png>)
+<figure><img src="../.gitbook/assets/Loaded successfully (2).png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Add a photo to a package
 
@@ -66,21 +66,21 @@ You can add photos of packages in the **Unloading** tab only. Photos are useful 
 
 1. In the **Unloading** tab, open the package to which you want to add a photo.
 
-![](<../.gitbook/assets/Loaded successfully (2).png>)
+<figure><img src="../.gitbook/assets/Loaded successfully (2).png" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Choose one of these options.
 
 * **Take a new photo**: Take a photo of the package with the camera of your device.
 
-![](<../.gitbook/assets/Loaded successfully (2).png>)
+<figure><img src="../.gitbook/assets/Loaded successfully (2).png" alt="" width="300"><figcaption></figcaption></figure>
 
 * **Choose an existing image**: Select an image from your gallery.
 
-![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_4_to_34–4_to_40.gif>)
+<figure><img src="../.gitbook/assets/Package-Loading and Unloading_timestamp_4_to_34–4_to_40.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 * **Cancel**: Close the photo options without uploading a photo.
 
-![](<../.gitbook/assets/Package-Loading and Unloading_timestamp_4_to_02–4_to_24.gif>)
+<figure><img src="../.gitbook/assets/Package-Loading and Unloading_timestamp_4_to_02–4_to_24.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Tips
 

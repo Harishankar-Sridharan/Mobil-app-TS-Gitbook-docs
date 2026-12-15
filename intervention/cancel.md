@@ -17,21 +17,21 @@ Cancel (abandon) an intervention that you started or were about to begin when ci
 
 1. Open the intervention that you want to abandon from your **Dashboard**.
 
-![](../.gitbook/assets/Intervention-Abandon_timestamp_0_to_00–0_to_18.gif)
+<figure><img src="../.gitbook/assets/Intervention-Abandon_timestamp_0_to_00–0_to_18.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Tap the **Abandon** button.
 
-![](<../.gitbook/assets/Media (9) (1).jpg>)
+<figure><img src="../.gitbook/assets/Media (9) (1).jpg" alt="" width="300"><figcaption></figcaption></figure>
 
 3. Confirm the cancellation in the pop-up window.
 
-![](<../.gitbook/assets/Media (15).jpg>)
+<figure><img src="../.gitbook/assets/Media (15).jpg" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
 The system processes your request and cancels the intervention.
 
-![](<../.gitbook/assets/Media (14).jpg>)
+<figure><img src="../.gitbook/assets/Media (14).jpg" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Tips
 

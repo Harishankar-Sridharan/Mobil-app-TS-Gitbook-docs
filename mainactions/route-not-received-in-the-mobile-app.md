@@ -30,13 +30,13 @@ When the planner shares a route from the TourSolver back office, the route appea
 
 If a deliverer is not linked to a mobile user, TourSolver does not share the route and shows, for example, "You cannot share your routes because some (11/11/2026 Truck10, 11/11/2026 Truck13) are not mapped with any mobile user."
 
-![](<../.gitbook/assets/AppLaunch-RouteNotReceived_NotMapped.jpg>)
+<figure><img src="../.gitbook/assets/AppLaunch-RouteNotReceived_NotMapped.jpg" alt="" width="470"><figcaption></figcaption></figure>
 
 1. In the back office, go to **My deliverers**.
 2. Click the **Edit** icon of the deliverer, and then click the **Vehicle** tab.
 3. In **Mobile app user**, select the user of the driver, and then click **Save**.
 
-![](<../.gitbook/assets/AppLaunch-CannotLogIn_MobileAppUser.jpg>)
+<figure><img src="../.gitbook/assets/AppLaunch-CannotLogIn_MobileAppUser.jpg" alt="" width="700"><figcaption></figcaption></figure>
 
 4. Share the route again.
 
@@ -46,7 +46,7 @@ If a deliverer is not linked to a mobile user, TourSolver does not share the rou
 2. In **My deliverers**, on the **General** tab of the deliverer, check that the deliverer belongs to one of these agencies.
 3. If needed, add the agency of the deliverer to the user on the **Agencies** tab, and then click **Save**.
 
-![](<../.gitbook/assets/AppLaunch-CannotLogIn_UsersAgencies.jpg>)
+<figure><img src="../.gitbook/assets/AppLaunch-CannotLogIn_UsersAgencies.jpg" alt="" width="700"><figcaption></figcaption></figure>
 
 ### Result
 

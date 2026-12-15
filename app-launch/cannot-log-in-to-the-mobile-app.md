@@ -30,7 +30,7 @@ Find and fix the cause when a driver cannot log in to the TourSolver mobile app:
 4. Check or reset the **Password (mobile app)**, and then click **Save**. Give the new password to the driver.
 5. Check **Last connection on** to see when the user last connected.
 
-![](<../.gitbook/assets/AppLaunch-CannotLogIn_MobileAccess.jpg>)
+<figure><img src="../.gitbook/assets/AppLaunch-CannotLogIn_MobileAccess.jpg" alt="" width="700"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -43,7 +43,7 @@ The user can connect to the mobile app with the login and the password registere
 3. In **Mobile app user**, select the user of the driver. If it shows **Unknown user**, the routes of this deliverer are not sent to any driver.
 4. Click **Save**.
 
-![](<../.gitbook/assets/AppLaunch-CannotLogIn_MobileAppUser.jpg>)
+<figure><img src="../.gitbook/assets/AppLaunch-CannotLogIn_MobileAppUser.jpg" alt="" width="700"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -55,7 +55,7 @@ The routes of the deliverer are sent to the selected user.
 2. In **My deliverers**, on the **General** tab of the deliverer, check that the deliverer belongs to one of these agencies.
 3. If the agencies do not match, change the agencies of the user on the **Agencies** tab, and then click **Save**.
 
-![](<../.gitbook/assets/AppLaunch-CannotLogIn_UsersAgencies.jpg>)
+<figure><img src="../.gitbook/assets/AppLaunch-CannotLogIn_UsersAgencies.jpg" alt="" width="700"><figcaption></figcaption></figure>
 
 ### Result
 

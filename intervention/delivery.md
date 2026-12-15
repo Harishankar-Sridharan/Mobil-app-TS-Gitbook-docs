@@ -23,121 +23,121 @@ The intervention screen shows a row of section icons at the top. Each icon can s
 * **Key information**: The title of the intervention, its status, start time, end time, and a timer.
 * **Additional details**: The site name, address, intervention title, date and time, announced time of arrival, estimated duration, participant names, and external reference.
 
-<figure><img src="../.gitbook/assets/image.png" alt="" width="360"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Start an intervention
 
 1. Open the intervention and start it.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_0_to_00–0_to_04.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_0_to_00–0_to_04.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Confirm the intervention in the confirmation pop-up.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_0_to_04–0_to_10.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_0_to_04–0_to_10.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Send an update or navigate to the site
 
 1. Tap the **email icon** to send an update or contact the relevant parties.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_0_to_54–1_to_03.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_0_to_54–1_to_03.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Tap the **navigation button** to open your preferred maps application and get the route guidance to the intervention site.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_1_to_03–1_to_18.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_1_to_03–1_to_18.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Manage the documents
 
 1. Tap **Docs** to upload the relevant documents.
 2. Tap a document to open it.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_1_to_45–1_to_52.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_1_to_45–1_to_52.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 3. To find a document faster, tap the **filter icon** at the top, sort the list by intervention or by site, and then tap **Apply**.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_2_to_02–2_to_06.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_2_to_02–2_to_06.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Scan and manage the packages
 
 1. Tap the scanner to scan the QR code.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_2_to_06–2_to_13.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_2_to_06–2_to_13.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Check the scan: the barcode number appears with a green circle next to it.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_2_to_25–2_to_31.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_2_to_25–2_to_31.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 3. Review the package information: the date and time of collection from the customer, the date and time of delivery to the customer, the order name, and the customer name and address.
 4. If needed, enter your remarks in the **comment box**.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_2_to_55–2_to_59.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_2_to_55–2_to_59.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 5. Tap **Save** to save your changes.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_2_to_59–3_to_05.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_2_to_59–3_to_05.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Take and upload photos
 
 1. Open the **Photos** section to document your work with clear images.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_3_to_17–3_to_21.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_3_to_17–3_to_21.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Tap the **Camera** icon to take a photo.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_3_to_21–3_to_26.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_3_to_21–3_to_26.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 3. Tap the **tick mark** to confirm and upload the photo.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_3_to_26–3_to_30.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_3_to_26–3_to_30.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 4. To upload an image from the gallery, tap the **photo** icon.
 
-![](../.gitbook/assets/Intervention-Delivery_removed_personal.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_removed_personal.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 5. Tap **Save** to save your changes.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_3_to_41–3_to_45.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_3_to_41–3_to_45.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Add remarks
 
 1. Open the **Remarks** section and enter the context or notes for the back office.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_3_to_49–3_to_53.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_3_to_49–3_to_53.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Upload an intervention report
 
 1. Open the **Reports** section to upload the intervention report.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_3_to_53–3_to_59.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_3_to_53–3_to_59.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Select the report type.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_4_to_03–4_to_07.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_4_to_03–4_to_07.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 3. Fill in the details of the selected report option. The fields depend on the configuration set in the back office.
 
-<figure><img src="../.gitbook/assets/Reports.png" alt="" width="343"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Reports.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Capture the customer signature
 
 1. Open the **Signature** section, enter the customer name, and have the customer sign in the signature box.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_4_to_29–4_to_34.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_4_to_29–4_to_34.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Complete the intervention
 
 1. Finish the intervention to sync your work with the back office.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_4_to_34–4_to_40.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_4_to_34–4_to_40.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. In the confirmation pop-up, tap **Confirm**.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_4_to_41–4_to_46.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_4_to_41–4_to_46.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
 The status of the intervention changes to completed.
 
-![](../.gitbook/assets/Intervention-Delivery_timestamp_4_to_49–5_to_00.gif)
+<figure><img src="../.gitbook/assets/Intervention-Delivery_timestamp_4_to_49–5_to_00.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Tips
 

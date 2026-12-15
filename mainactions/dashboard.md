@@ -23,15 +23,15 @@ The Dashboard is the first screen after you sign in, and gives you a quick overv
 
 1. Sign in. The Dashboard displays your schedule and your progress. For example, the **Progress bar** shows "0 by 10": you have 10 interventions scheduled for today, and none is completed yet.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_2_to_02.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_2_to_02.png" alt="" width="300"><figcaption></figcaption></figure>
 
 2. In the **top left corner**, check your **avatar** and your **name**.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_0_to_11.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_0_to_11.png" alt="" width="300"><figcaption></figcaption></figure>
 
 3. In the **top right corner**, check the **sync time**: the last time the app successfully synced with the back office.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_0_to_24.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_0_to_24.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Use the quick action buttons
 
@@ -39,15 +39,15 @@ The quick action buttons are just below the top section.
 
 1. Tap **Search** to quickly find an intervention from a customer name, a number, a date, or an address.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_0_to_55.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_0_to_55.png" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Tap **In Progress Interventions** to display the list of your interventions that are currently in progress.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_1_to_09.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_1_to_09.png" alt="" width="300"><figcaption></figcaption></figure>
 
 3. Tap **Load Packages** to load all the delivery packages onto your truck before you start your route of the day.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_1_to_18.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_1_to_18.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Find a specific intervention
 
@@ -63,12 +63,12 @@ The app displays the matching results, so that you go directly to the task.
 
 1. Locate the **Agenda carousel**, below the quick action buttons. It shows your **schedule for today**: the **day** (for example, "today", "yesterday", or "tomorrow") is on the **left side**, and the **actual date** is on the **right side**.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_1_to_54.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_1_to_54.png" alt="" width="300"><figcaption></figcaption></figure>
 
 2. To see yesterday's schedule, **swipe the carousel to the right**.
 3. To see tomorrow's schedule, **swipe the carousel to the left**.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_1_to_29.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_1_to_29.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -78,14 +78,14 @@ The day and the date of the carousel update to show your selection.
 
 1. Below the agenda carousel, check the **progress bar**: it shows how many interventions you have completed today, and updates in real time as you complete them.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_1_to_54.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_1_to_54.png" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Below the progress bar, check the **route summary**:
    * **Route**: The total distance that you travel today.
    * **Travel**: The total planned kilometers of the day.
    * **Intervention**: The overall duration of the interventions planned for the day.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_2_to_21.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_2_to_21.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Browse your interventions
 
@@ -97,25 +97,25 @@ The day and the date of the carousel update to show your selection.
    * The **estimated duration** of the intervention.
    * The small **colored circle** in the top right corner, which shows the current status of the intervention (for example, completed or accepted). The legend of these colors is in the **Calendar** menu, under the **filter** option.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_3_to_27.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_3_to_27.png" alt="" width="300"><figcaption></figcaption></figure>
 
 4. Look for the small yellow **"late"** flag at the bottom center of a card: it shows that the task is late.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_3_to_58.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_3_to_58.png" alt="" width="300"><figcaption></figcaption></figure>
 
 5. Read each card to see all the necessary information of the task at a glance.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_2_to_46.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_2_to_46.png" alt="" width="300"><figcaption></figcaption></figure>
 
 6. To view all your interventions of the day, **swipe the cards from right to left**.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_2_to_57.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_2_to_57.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Move around the app
 
 1. At the very bottom of the Dashboard, tap a main menu button: **Menu**, **Dashboard**, **Calendar**, **Leads and Customers**, or **Settings**.
 
-![](../.gitbook/assets/MainActions-Dashboard_timestamp_4_to_09.png)
+<figure><img src="../.gitbook/assets/MainActions-Dashboard_timestamp_4_to_09.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Tips
 

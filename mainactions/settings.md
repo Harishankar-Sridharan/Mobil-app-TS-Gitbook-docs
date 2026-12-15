@@ -31,7 +31,7 @@ The Settings screen has three sections:
 1. Launch the **TourSolver Mobile** app.
 2. On the bottom navigation bar, tap the **gear icon**.
 
-![](../.gitbook/assets/MainActions-Settings_timestamp_0_to_17.png)
+<figure><img src="../.gitbook/assets/MainActions-Settings_timestamp_0_to_17.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -42,34 +42,34 @@ The **Settings** screen is displayed, with three sections: **Actions**, **My Set
 1. On the Settings screen, go to the **My Settings** section.
 2. Tap the **measurement unit** option.
 
-![](../.gitbook/assets/MainActions-Settings_timestamp_1_to_42–1_to_49.gif)
+<figure><img src="../.gitbook/assets/MainActions-Settings_timestamp_1_to_42–1_to_49.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 3. Select **Kilometer** or **Miles**, based on your region or preference.
 
-![](../.gitbook/assets/MainActions-Settings_timestamp_1_to_49–1_to_55.gif)
+<figure><img src="../.gitbook/assets/MainActions-Settings_timestamp_1_to_49–1_to_55.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Enable the privacy mode
 
 1. On the Settings screen, in the **My Settings** section, find the **Enable privacy mode** option.
 
-![](../.gitbook/assets/MainActions-Settings_timestamp_1_to_55–1_to_59.gif)
+<figure><img src="../.gitbook/assets/MainActions-Settings_timestamp_1_to_55–1_to_59.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Toggle the switch **on** to limit the data collection of the app, or **off**.
 
-![](../.gitbook/assets/MainActions-Settings_timestamp_1_to_55–2_to_06.gif)
+<figure><img src="../.gitbook/assets/MainActions-Settings_timestamp_1_to_55–2_to_06.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Clear the app cache
 
 1. On the Settings screen, in the **Actions** section, tap **Clear Cache**.
 2. A confirmation pop-up asks: "Are you sure you want to clear the cache of your application?"
 
-![](../.gitbook/assets/MainActions-Settings_timestamp_0_to_43–0_to_50.gif)
+<figure><img src="../.gitbook/assets/MainActions-Settings_timestamp_0_to_43–0_to_50.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Read the General Conditions of Use
 
 1. On the Settings screen, in the **Actions** section, tap **General Conditions of Use**.
 
-![](../.gitbook/assets/MainActions-Settings_timestamp_1_to_07–1_to_14.gif)
+<figure><img src="../.gitbook/assets/MainActions-Settings_timestamp_1_to_07–1_to_14.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -79,7 +79,7 @@ A new screen shows the full legal notices, terms, and definitions.
 
 1. On the Settings screen, in the **Actions** section, tap **Send Location Logs**.
 
-![](../.gitbook/assets/MainActions-Settings_timestamp_1_to_33–1_to_40.gif)
+<figure><img src="../.gitbook/assets/MainActions-Settings_timestamp_1_to_33–1_to_40.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 

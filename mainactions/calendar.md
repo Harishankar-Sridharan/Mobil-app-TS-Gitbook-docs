@@ -27,22 +27,22 @@ Use the calendar screen to view and manage all your planned activities, for toda
 1. Go to the main dashboard of the app.
 2. In the main action buttons at the **bottom** of the screen, tap the **calendar button**.
 
-![](../.gitbook/assets/MainActions-Calendar_timestamp_0_to_12–0_to_29.gif)
+<figure><img src="../.gitbook/assets/MainActions-Calendar_timestamp_0_to_12–0_to_29.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Change the view date
 
 1. On the calendar screen, tap the **calendar icon** at the **top left**.
 
-![](../.gitbook/assets/MainActions-Calendar_timestamp_0_to_32–0_to_46.gif)
+<figure><img src="../.gitbook/assets/MainActions-Calendar_timestamp_0_to_32–0_to_46.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. The current month is displayed, with today's date highlighted.
 3. Select another date.
 
-![](../.gitbook/assets/MainActions-Calendar_timestamp_0_to_55–1_to_03.gif)
+<figure><img src="../.gitbook/assets/MainActions-Calendar_timestamp_0_to_55–1_to_03.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 4. Tap **OK** to confirm your selection, or tap **Cancel** to close the pop-up without changing the date.
 
-![](../.gitbook/assets/MainActions-Calendar_timestamp_1_to_53–2_to_04.gif)
+<figure><img src="../.gitbook/assets/MainActions-Calendar_timestamp_1_to_53–2_to_04.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -53,17 +53,17 @@ The calendar shows the interventions of the selected date.
 1. At the top center of the screen, next to the calendar icon, find the two view icons.
 2. Tap the icon of the view that you want to display.
 
-![](../.gitbook/assets/MainActions-Calendar_timestamp_2_to_12–2_to_19.gif)
+<figure><img src="../.gitbook/assets/MainActions-Calendar_timestamp_2_to_12–2_to_19.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Filter the display
 
 1. Tap the **filter button** at the **top right** of the screen.
 
-![](../.gitbook/assets/MainActions-Calendar_timestamp_2_to_33–2_to_37.gif)
+<figure><img src="../.gitbook/assets/MainActions-Calendar_timestamp_2_to_33–2_to_37.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 2. Select **Week**, **Day**, or **List**.
 
-![](../.gitbook/assets/MainActions-Calendar_timestamp_5_to_44–5_to_53.gif)
+<figure><img src="../.gitbook/assets/MainActions-Calendar_timestamp_5_to_44–5_to_53.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## View the intervention details
 
@@ -85,7 +85,7 @@ The calendar shows the interventions of the selected date.
    * Your **route**, drawn on the map.
 3. Open the full-screen map view to see the intervention cards alongside the map.
 
-![](../.gitbook/assets/MainActions-Calendar_timestamp_4_to_23–4_to_29.gif)
+<figure><img src="../.gitbook/assets/MainActions-Calendar_timestamp_4_to_23–4_to_29.gif" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Return to the main calendar screen
 

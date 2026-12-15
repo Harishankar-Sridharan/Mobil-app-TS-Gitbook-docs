@@ -21,7 +21,7 @@ Use the **Sites** tab of **Sites & Leads** to view and manage the customer locat
 1. On the dashboard, tap **Sites and Leads** at the bottom of the screen, next to the **Calendar** tab.
 2. Tap **Sites**, before the **Leads** tab.
 
-![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_0_to_21.png)
+<figure><img src="../.gitbook/assets/Sites&#x26;Leads-Leads_timestamp_0_to_21.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## View the details of a customer
 
@@ -29,7 +29,7 @@ Each customer order is displayed as a card with key information.
 
 1. Tap a customer card.
 
-![](../.gitbook/assets/Sites.png)
+<figure><img src="../.gitbook/assets/Sites.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -50,7 +50,7 @@ You can take a new photo or upload one from your gallery.
    * Select a photo in your gallery.
    * Tap **Done** to upload the image.
 
-![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_1_to_13.png)
+<figure><img src="../.gitbook/assets/Sites&#x26;Leads-Leads_timestamp_1_to_13.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Relocate a customer site
 
@@ -60,7 +60,7 @@ Relocate a site to update the customer's coordinates to your current position.
 2. In the pop-up options, select **Relocate**.
 3. In the confirmation message, tap **Confirm**.
 
-![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_1_to_59.png)
+<figure><img src="../.gitbook/assets/Sites&#x26;Leads-Leads_timestamp_1_to_59.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -70,7 +70,7 @@ The customer's coordinates are updated to your current position.
 
 1. Tap the **copy button**, just below the photo icon.
 
-![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_2_to_16.png)
+<figure><img src="../.gitbook/assets/Sites&#x26;Leads-Leads_timestamp_2_to_16.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -84,7 +84,7 @@ Share the customer details with another person with a QR code.
 2. Tap **Send to device**.
 3. Tap **Use QR code**.
 
-![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_2_to_22.png)
+<figure><img src="../.gitbook/assets/Sites&#x26;Leads-Leads_timestamp_2_to_22.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Navigate to a customer
 
@@ -93,7 +93,7 @@ The application integrates with navigation apps, such as Google Maps, for drivin
 1. Tap the **navigation button**, below the copy button.
 2. In the available navigation options, select **Google Maps**.
 
-![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_2_to_44.png)
+<figure><img src="../.gitbook/assets/Sites&#x26;Leads-Leads_timestamp_2_to_44.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Link a document to a customer
 
@@ -111,14 +111,14 @@ You can take a photo of a document or upload a document from a folder.
    * Tap **Confirm**.
    * Select a document in the folder.
 
-![](../.gitbook/assets/Sites\&Leads-Leads_timestamp_3_to_13.png)
+<figure><img src="../.gitbook/assets/Sites&#x26;Leads-Leads_timestamp_3_to_13.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Switch between the list and map views
 
 1. To see the customer sites on a map, tap the **map icon**.
 2. To see a detailed summary of the customer information, tap the **list icon**.
 
-![](../.gitbook/assets/Sites.png)
+<figure><img src="../.gitbook/assets/Sites.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -130,7 +130,7 @@ In the map view, the app displays the customer locations on a map. In the list v
 2. In the search bar, enter the customer's name, address, or address type.
 3. Select the address in the drop-down list.
 
-![](../.gitbook/assets/Sites.png)
+<figure><img src="../.gitbook/assets/Sites.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
@@ -141,7 +141,7 @@ The address results are displayed.
 1. Tap **Around Me** to display the nearby sites on the map.
 2. Zoom in or out to see the customer's location more closely.
 
-![](<../.gitbook/assets/Sites 1.png>)
+<figure><img src="../.gitbook/assets/Sites 1.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ## Filter the sites by distance or travel time
 
@@ -149,7 +149,7 @@ The address results are displayed.
 2. Set a **maximum distance in miles** or a **travel time in minutes**. For example, show only the customers within a 4.35-mile radius, or up to 15.53 miles, based on your service range.
 3. Tap the **save button** to apply the changes.
 
-![](<../.gitbook/assets/Sites 1.png>)
+<figure><img src="../.gitbook/assets/Sites 1.png" alt="" width="300"><figcaption></figcaption></figure>
 
 ### Result
 
