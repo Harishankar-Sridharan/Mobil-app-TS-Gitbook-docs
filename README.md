@@ -69,7 +69,10 @@ The **TourSolver Mobile** app is the field companion of TourSolver. Drivers and 
 | Collect a pickup | [Pickup](intervention/pickup.md) |
 | Undo an action | [Undo](intervention/undo.md) |
 | Cancel a visit | [Cancel](intervention/cancel.md) |
+| Refuse or cancel a visit without notifying the customer | [Refuse or Cancel a Visit Without Notifying the Customer](intervention/refuse-or-cancel-without-notifying-the-customer.md) |
+| Change the settings of the app | [Settings](mainactions/settings.md) |
 | Load and unload my packages | [Loading - Unloading](package/loading-unloading.md) |
+| Find a customer site | [Sites](sites-and-leads/sites.md) |
 | Record a lead | [Leads](sites-and-leads/leads.md) |
 | Get a route that didn't arrive | [Route Not Received in the Mobile App](mainactions/route-not-received-in-the-mobile-app.md) |
 | Find a topic by name | [Find a Topic (A–Z)](reference/find-a-topic.md) |
